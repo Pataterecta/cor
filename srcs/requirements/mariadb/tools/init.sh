@@ -7,7 +7,7 @@ MYSQL_ROOT_PASSWORD="$(cat "$MYSQL_ROOT_PASSWORD_FILE")"
 mkdir -p /tmp
 chmod 1777 /tmp
 
-if [ ! -d "/var/lib/mysql/" ]; then
+if [ ! -f "/var/lib/mysql/" ]; then
     echo "Initializing MariaDB"
 
     mariadb-install-db \
